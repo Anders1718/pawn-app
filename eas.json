@@ -1,6 +1,7 @@
 {
   "cli": {
-    "version": ">= 10.1.1"
+    "version": ">= 10.1.1",
+    "appVersionSource": "remote"
   },
   "build": {
     "development": {
@@ -19,13 +20,15 @@
     "production": {
       "ios": {
         "image": "latest"
-      }
+      },
+      "autoIncrement": true
     },
     "production-prebuild": {
       "ios": {
         "image": "latest"
       },
-      "prebuildCommand": "npx expo prebuild --clean"
+      "prebuildCommand": "npx expo prebuild --clean",
+      "autoIncrement": true
     },
     "local": {
       "ios": {
@@ -35,6 +38,10 @@
     }
   },
   "submit": {
-    "production": {}
+    "production": {
+      "ios": {
+        "ascAppId": "6550890860"
+      }
+    }
   }
 }
